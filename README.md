@@ -6,14 +6,13 @@ I build focused software for niche markets — AI tooling, automation, and produ
 ## 🚀 What I'm building
 
 - **[Anyhealth](https://anyhealth.com.au)** — ambient clinical documentation for allied health.
-- **[Anystack](https://anystack.tech)** — an independent software company in Okinawa, building focused software for niche markets. Shipping [Enichan](https://anystack.tech/en/products/enichan), and [Kamekame](https://kamekame.ai).
 - **[Find a Doc, Japan](https://findadoc.jp)** — volunteer CTO at a Japanese NPO improving multilingual access to healthcare. Open source.
 - **[Bored Dragon](https://bored-dragon.com)** — an independent game studio. RPGs and roguelikes; small games, built properly.
 
 ## ⚡ Focus areas
 
+- Healthtech
 - AI agents & automation
-- Shipping small, well-scoped products end to end
 - Indie games and experimental prototypes
 
 ## 🌏 Let's connect
